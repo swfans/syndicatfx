@@ -9435,7 +9435,7 @@ CPGetObjective:	/* 0x16e40 */
 		mov    %cl,(%esp)
 		test   %ch,%ch
 		jne    jump_16e9d
-		cmp    $0x9c632,%ebx
+		cmp    $EXPORT_SYMBOL(level__CPObjectives)+0x780,%ebx
 		jne    jump_16e9d
 		cmpb   $0x0,0x4(%esp)
 		je     jump_16f12
